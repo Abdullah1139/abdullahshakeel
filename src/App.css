@@ -82,6 +82,12 @@
   transform: rotate(15deg);
 }
 
+/* Desktop Theme Toggle */
+.theme-toggle-desktop {
+  display: flex;
+  align-items: center;
+}
+
 /* Hamburger Menu - Hidden by default */
 .hamburger {
   display: none;
@@ -123,6 +129,10 @@
 @media (max-width: 768px) {
   .hamburger {
     display: flex;
+  }
+
+  .theme-toggle-desktop {
+    display: none; /* Hide desktop theme toggle on mobile */
   }
 
   .nav-links {
@@ -181,17 +191,14 @@
     padding: 1rem 2rem;
     border-top: 1px solid var(--border-color);
   }
-
-  /* Hide theme toggle in regular nav items on mobile */
-  .nav-links li:not(.theme-toggle-mobile) .theme-toggle {
-    display: none;
-  }
 }
 
 /* Prevent body scroll when menu is open */
 body.menu-open {
   overflow: hidden;
 }
+
+
 /* Hero Styles */
 .hero {
   margin-top: 80px;

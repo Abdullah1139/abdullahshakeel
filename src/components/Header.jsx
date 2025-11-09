@@ -20,6 +20,11 @@ const Header = ({ darkMode, toggleTheme }) => {
             <h2>Abdullah Shakeel</h2>
           </div>
           
+          {/* Desktop Theme Toggle */}
+          <div className="theme-toggle-desktop">
+            <ThemeToggle darkMode={darkMode} toggleTheme={toggleTheme} />
+          </div>
+          
           {/* Hamburger Menu Button */}
           <button 
             className={`hamburger ${isMenuOpen ? 'hamburger--active' : ''}`}
